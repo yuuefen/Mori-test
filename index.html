@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F5EF">
+  <meta name="description" content="MORI — тематические подарочные коробки. Эмоции и атмосфера в одной коробке.">
+  <title>MORI — эмоции и атмосфера в одной коробке</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Небольшие вещи. Большие чувства.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MORI — на главную">MORI<span>moments, made thoughtful</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#catalog">Каталог</a><a href="#constructor">Собрать коробку</a><a href="#about">О MORI</a><a href="#delivery">Доставка</a>
+    </nav>
+    <button class="cart-trigger" id="openCart" aria-label="Открыть корзину">Корзина <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">MORI · ПОДАРКИ С НАСТРОЕНИЕМ</p>
+        <h1>Эмоции и атмосфера<br><em>в одной коробке.</em></h1>
+        <p class="hero-text">Тематические подарочные наборы, в которых каждая деталь поддерживает общую идею. Для тихого вечера, заботы о себе, вдохновения или тёплого «я рядом».</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#catalog">Выбрать коробку <span>↗</span></a><button class="text-link" id="startQuiz">Помогите определиться <span>→</span></button></div>
+        <div class="hero-note"><span class="note-line"></span> Продумано с вниманием к деталям</div>
+      </div>
+      <div class="hero-visual reveal">
+        <img src="assets/mori-hero.jpg" alt="Подарочная коробка в натуральной упаковке с чаем, свечой, блокнотом и кружкой">
+        <div class="photo-caption"><span>01 / 04</span><span>маленький повод замедлиться</span></div>
+        <span class="vertical-label">A LITTLE BOX OF FEELING</span>
+      </div>
+      <div class="hero-stamp">made<br>with care</div>
+    </section>
+
+    <section class="benefits section-wrap">
+      <div class="section-intro"><p class="eyebrow">ПОЧЕМУ MORI</p><h2>Подарок — это<br><em>больше, чем вещи.</em></h2></div>
+      <div class="benefit-grid">
+        <article class="benefit"><span class="benefit-mark">✳</span><h3>Готовая идея</h3><p>Не нужно искать и сочетать предметы по отдельности — мы объединяем их общей темой.</p></article>
+        <article class="benefit"><span class="benefit-mark">⌁</span><h3>Личное настроение</h3><p>Выберите готовую коробку или соберите собственную композицию.</p></article>
+        <article class="benefit"><span class="benefit-mark">◌</span><h3>Внимание к деталям</h3><p>Наполнение и оформление работают вместе, создавая цельное впечатление.</p></article>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="section-wrap">
+        <div class="section-heading"><div><p class="eyebrow">КОЛЛЕКЦИЯ MORI</p><h2>Выберите своё <em>настроение</em></h2></div><p class="heading-aside">Четыре истории —<br>четыре способа сказать важное.</p></div>
+        <div class="catalog-tools"><label class="search-box"><span>⌕</span><input id="catalogSearch" type="search" placeholder="Найти коробку..." aria-label="Поиск по каталогу"></label><span class="catalog-count" id="catalogCount">4 коробки</span></div>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-name="Тихий вечер" data-desc="Для спокойного отдыха и уютной атмосферы дома. Концепция предполагает чай, небольшую сладость, свечу, блокнот и карточку с идеей вечернего ритуала." data-price="1590" data-image="assets/box-1.jpg">
+            <button class="product-image" data-details="0" aria-label="Подробнее о коробке Тихий вечер"><img src="assets/box-1.jpg" alt="Тематическая подарочная коробка Тихий вечер"><span class="image-index">01</span></button>
+            <div class="product-info"><div><p class="product-kicker">ДЛЯ ПАУЗЫ И ПОКОЯ</p><h3>Тихий вечер</h3></div><strong>1 590 ₽</strong></div>
+            <p class="product-desc">Время замедлиться, заварить чай и побыть наедине с собой.</p>
+            <div class="product-actions"><button class="btn btn-outline" data-details="0">Подробнее</button><button class="add-btn" data-add="0" aria-label="Добавить Тихий вечер в корзину">Добавить <span>＋</span></button></div>
+          </article>
+          <article class="product-card" data-name="Время для себя" data-desc="Набор о заботе о себе, личных ритуалах, отдыхе и небольших повседневных радостях." data-price="1690" data-image="assets/box-2.jpg">
+            <button class="product-image" data-details="1" aria-label="Подробнее о коробке Время для себя"><img src="assets/box-2.jpg" alt="Подарочная коробка Время для себя"><span class="image-index">02</span></button>
+            <div class="product-info"><div><p class="product-kicker">ДЛЯ ЗАБОТЫ О СЕБЕ</p><h3>Время для себя</h3></div><strong>1 690 ₽</strong></div>
+            <p class="product-desc">Небольшое напоминание, что забота о себе — тоже важный план.</p>
+            <div class="product-actions"><button class="btn btn-outline" data-details="1">Подробнее</button><button class="add-btn" data-add="1" aria-label="Добавить Время для себя в корзину">Добавить <span>＋</span></button></div>
+          </article>
+          <article class="product-card" data-name="Вдохновение" data-desc="Коробка для творчества, новых идей и продуктивного настроения. Основу концепции составляют канцелярские принадлежности, блокноты и предметы для творчества и планирования." data-price="1790" data-image="assets/box-3.jpg">
+            <button class="product-image" data-details="2" aria-label="Подробнее о коробке Вдохновение"><img src="assets/box-3.jpg" alt="Подарочная коробка Вдохновение"><span class="image-index">03</span></button>
+            <div class="product-info"><div><p class="product-kicker">ДЛЯ НОВЫХ ИДЕЙ</p><h3>Вдохновение</h3></div><strong>1 790 ₽</strong></div>
+            <p class="product-desc">Для заметок на полях, новых замыслов и творческого импульса.</p>
+            <div class="product-actions"><button class="btn btn-outline" data-details="2">Подробнее</button><button class="add-btn" data-add="2" aria-label="Добавить Вдохновение в корзину">Добавить <span>＋</span></button></div>
+          </article>
+          <article class="product-card" data-name="С теплом" data-desc="Подарочный набор, предназначенный для выражения заботы и внимания близкому человеку. Его идея — создать приятное впечатление и передать тёплые эмоции через подобранные предметы." data-price="2990" data-image="assets/box-4.jpg">
+            <button class="product-image" data-details="3" aria-label="Подробнее о коробке С теплом"><img src="assets/box-4.jpg" alt="Подарочная коробка С теплом"><span class="image-index">04</span></button>
+            <div class="product-info"><div><p class="product-kicker">ДЛЯ БЛИЗКОГО ЧЕЛОВЕКА</p><h3>С теплом</h3></div><strong>2 990 ₽</strong></div>
+            <p class="product-desc">Тёплый жест внимания, когда хочется сказать больше, чем словами.</p>
+            <div class="product-actions"><button class="btn btn-outline" data-details="3">Подробнее</button><button class="add-btn" data-add="3" aria-label="Добавить С теплом в корзину">Добавить <span>＋</span></button></div>
+          </article>
+        </div>
+        <p class="catalog-footnote">Состав коробок описан на уровне концепции. Фактическое наполнение может уточняться перед запуском продаж.</p>
+      </div>
+    </section>
+
+    <section class="quiz-section section-wrap" id="quiz">
+      <div class="quiz-art"><img src="assets/box-2.jpg" alt="Детали уютного подарочного набора"><span class="art-note">найдите<br>своё MORI</span></div>
+      <div class="quiz-copy"><p class="eyebrow">НЕ ЗНАЕТЕ, ЧТО ВЫБРАТЬ?</p><h2>Пусть настроение<br><em>подскажет.</em></h2><p>Ответьте на несколько простых вопросов — и мы предложим коробку, которая ближе всего к вашему моменту.</p><button class="btn btn-primary" id="startQuiz2">Подобрать коробку <span>↗</span></button><span class="small-note">Небольшой тест · 3 вопроса</span></div>
+    </section>
+
+    <section class="builder-section" id="constructor">
+      <div class="section-wrap">
+        <div class="section-heading"><div><p class="eyebrow">ВАША КОМПОЗИЦИЯ</p><h2>Соберите коробку<br><em>своими руками.</em></h2></div><p class="heading-aside">Добавьте то, что хочется<br>подарить или оставить себе.</p></div>
+        <div class="builder-layout">
+          <div class="builder-items" id="builderItems">
+            <article class="builder-item"><span class="item-symbol">茶</span><div><h3>Чай или какао</h3><p>Тёплая пауза в течение дня</p></div><strong>280 ₽</strong><button data-builder="Чай или какао" data-price="280">＋</button></article>
+            <article class="builder-item"><span class="item-symbol">✿</span><div><h3>Сладость</h3><p>Небольшое удовольствие</p></div><strong>250 ₽</strong><button data-builder="Сладость" data-price="250">＋</button></article>
+            <article class="builder-item"><span class="item-symbol">◉</span><div><h3>Свеча</h3><p>Мягкий свет и атмосфера</p></div><strong>450 ₽</strong><button data-builder="Свеча" data-price="450">＋</button></article>
+            <article class="builder-item"><span class="item-symbol">❋</span><div><h3>Уходовое средство</h3><p>Для личного ритуала заботы</p></div><strong>390 ₽</strong><button data-builder="Уходовое средство" data-price="390">＋</button></article>
+            <article class="builder-item"><span class="item-symbol">▤</span><div><h3>Блокнот</h3><p>Для мыслей и планов</p></div><strong>320 ₽</strong><button data-builder="Блокнот" data-price="320">＋</button></article>
+            <article class="builder-item"><span class="item-symbol">◡</span><div><h3>Кружка</h3><p>Любимый напиток рядом</p></div><strong>550 ₽</strong><button data-builder="Кружка" data-price="550">＋</button></article>
+            <article class="builder-item"><span class="item-symbol">✧</span><div><h3>Декоративный элемент</h3><p>Финальный штрих композиции</p></div><strong>400 ₽</strong><button data-builder="Декоративный элемент" data-price="400">＋</button></article>
+          </div>
+          <aside class="builder-summary"><p class="eyebrow">ВАША КОРОБКА</p><div class="summary-illustration">MORI <span>✳</span></div><h3>Состав набора</h3><ul id="builderSelection"><li class="empty-selection">Пока здесь пусто.<br>Выберите элементы слева.</li></ul><div class="summary-total"><span>Итого</span><strong id="builderTotal">0 ₽</strong></div><button class="btn btn-primary full-btn" id="addCustom" disabled>Добавить в корзину</button><p class="tiny-note">Стоимость рассчитывается по выбранным позициям. Упаковка и другие возможные условия уточняются отдельно.</p></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-layout">
+        <div class="about-copy"><p class="eyebrow">НЕ ПРОСТО ПОДАРОК</p><h2>Мы собираем<br><em>маленькие моменты.</em></h2><p>MORI — концепция интернет-магазина персонализированных тематических подарочных коробок. Мы объединяем несколько предметов в одну композицию, чтобы она передавала настроение, эмоцию или соответствовала важному моменту.</p><p>В основе каждой коробки — общая идея: спокойный вечер, забота о себе, вдохновение или внимание к близкому человеку. Можно выбрать готовое решение или создать своё.</p><a class="text-link" href="#constructor">Создать свою композицию <span>→</span></a></div>
+        <div class="about-photo"><img src="assets/mori-hero.jpg" alt="Натуральная упаковка и предметы для подарочного набора"><div class="photo-seal">MORI<br><small>thoughtful gifts</small></div></div>
+      </div>
+    </section>
+
+    <section class="moments-section section-wrap">
+      <div class="section-heading"><div><p class="eyebrow">MORI MOMENTS</p><h2>Чуть больше <em>заботы.</em></h2></div><p class="heading-aside">Программа лояльности<br>для тех, кто возвращается.</p></div>
+      <div class="loyalty-card"><div class="loyalty-left"><span class="loyalty-mark">M.</span><p class="eyebrow">MORI MOMENTS</p><h3>Хорошие моменты<br>имеют свойство<br><em>накапливаться.</em></h3></div><div class="loyalty-details"><div><strong>5%</strong><span>от покупки — бонусами</span></div><div><strong>200</strong><span>приветственных бонусов за регистрацию</span></div><div><strong>300</strong><span>бонусов ко дню рождения</span></div><p>Накопленными бонусами предполагается оплачивать до 30% следующего заказа. Условия программы требуют подтверждения перед запуском магазина.</p></div></div>
+    </section>
+
+    <section class="delivery-section" id="delivery">
+      <div class="section-wrap delivery-layout"><div><p class="eyebrow">ВАЖНЫЕ ДЕТАЛИ</p><h2>От выбора<br><em>до вашего порога.</em></h2><p class="delivery-lead">Мы предусмотрели путь заказа — от выбора настроения до подготовки коробки к отправке.</p></div><div class="delivery-steps"><article><span>01</span><div><h3>Вы выбираете</h3><p>Готовую тематическую коробку или собственное наполнение.</p></div></article><article><span>02</span><div><h3>Мы комплектуем</h3><p>Подбираем товары, проверяем сочетание и оформляем набор.</p></div></article><article><span>03</span><div><h3>Готовим к отправке</h3><p>Передаём подготовленный заказ службе доставки.</p></div></article><p class="delivery-disclaimer">Точные сроки, стоимость, доступная география доставки и способы оплаты в описании проекта не указаны. Эти условия необходимо будет добавить перед приёмом реальных заказов.</p></div></div>
+    </section>
+
+    <section class="faq-section section-wrap" id="faq"><div class="section-heading"><div><p class="eyebrow">ВОПРОСЫ И ОТВЕТЫ</p><h2>Перед тем как <em>выбрать.</em></h2></div></div>
+      <div class="faq-list">
+        <details><summary>Можно ли изменить готовую коробку?<span>＋</span></summary><p>Концепция MORI предусматривает персонализацию: можно выбрать готовый набор или самостоятельно сформировать свою композицию в конструкторе.</p></details>
+        <details><summary>Как формируется стоимость индивидуального набора?<span>＋</span></summary><p>Стоимость складывается из цен выбранных товаров. Итог пересчитывается автоматически в конструкторе.</p></details>
+        <details><summary>Можно ли заказать коробку в подарок?<span>＋</span></summary><p>Да, тематические коробки задуманы как готовые подарочные решения, в том числе для близких, друзей или коллег.</p></details>
+        <details><summary>Как оплатить заказ и сколько занимает доставка?<span>＋</span></summary><p>Способы оплаты, сроки и стоимость доставки пока не определены. На этом демонстрационном сайте оформление заказа не отправляется продавцу и не включает оплату.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#home">MORI<span>эмоции и атмосфера в одной коробке</span></a><p>Маленькие поводы<br>почувствовать больше.</p><div class="footer-links"><a href="#catalog">Каталог</a><a href="#constructor">Конструктор</a><a href="#about">О проекте</a><a href="#faq">Вопросы</a></div></div><div class="footer-bottom"><span>© MORI · Концепция авторского бренда подарков</span><span>Сделано с вниманием к деталям</span></div></footer>
+
+  <div class="overlay" id="modalOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" data-close aria-label="Закрыть">×</button><div id="modalContent"></div></section></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Корзина" aria-hidden="true"><div class="drawer-head"><div><p class="eyebrow">ВАШ ВЫБОР</p><h2>Корзина</h2></div><button class="modal-close" id="closeCart" aria-label="Закрыть корзину">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Пока здесь ничего нет.<br>Пусть первая коробка найдёт вас.</p></div><div class="cart-bottom"><div class="summary-total"><span>Итого</span><strong id="cartTotal">0 ₽</strong></div><button class="btn btn-primary full-btn" id="checkoutBtn" disabled>Перейти к оформлению</button><p class="tiny-note">Демонстрационная корзина: заказ не отправляется и оплата не производится.</p></div></aside>
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
+
+  <button class="support-fab" id="supportFab" aria-label="Открыть поддержку">✳ <span>Есть вопрос?</span></button>
+  <section class="support-panel" id="supportPanel" aria-label="Чат поддержки" aria-hidden="true"><div class="support-head"><div><span class="support-dot"></span><strong>На связи с MORI</strong><small>Демонстрационный помощник</small></div><button id="closeSupport" aria-label="Закрыть чат">×</button></div><div class="chat-messages" id="chatMessages"><div class="chat-bubble bot">Здравствуйте! Рады видеть вас в MORI. Чем можем помочь с выбором подарка?</div></div><div class="quick-topics"><button data-topic="catalog">Коробки и цены</button><button data-topic="custom">Свой набор</button><button data-topic="delivery">Доставка</button><button data-topic="order">Мой заказ</button></div><form id="chatForm" class="chat-form"><input id="chatInput" type="text" placeholder="Напишите сообщение..." aria-label="Сообщение"><button aria-label="Отправить сообщение">↑</button></form><p class="chat-disclaimer">Ответы автоматические. Сообщения не отправляются на сервер.</p></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
